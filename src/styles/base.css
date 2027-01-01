@@ -15,6 +15,7 @@ body {
   font-size: var(--text-base);
   line-height: 1.6;
   color: var(--color-text);
+  background: linear-gradient(180deg, #E8F6FE 0%, #FFFFFF 36%, #EAF6FE 72%, #FFFFFF 100%);
   background-color: var(--color-bg);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;

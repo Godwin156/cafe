@@ -1,28 +1,28 @@
 :root {
-  /* Color Palette — Warm Artisanal Bakery & Specialty Coffee */
-  --color-bg: #FAF6F0;
-  --color-bg-alt: #F2EAE0;
+  /* Color Palette — Airy Sky Blue & Crisp White Café */
+  --color-bg: #F4FAFE;
+  --color-bg-alt: #D6EEFC;
   --color-surface: #FFFFFF;
-  --color-espresso: #231A15;
-  --color-espresso-soft: #362820;
+  --color-espresso: #0C4A6E;
+  --color-espresso-soft: #155E8A;
 
-  --color-text: #231A15;
-  --color-text-muted: #5C4D43;
-  --color-text-on-dark: #FAF6F0;
-  --color-text-on-dark-muted: #D8CBBF;
+  --color-text: #0E2F49;
+  --color-text-muted: #40617C;
+  --color-text-on-dark: #F7FCFF;
+  --color-text-on-dark-muted: #C8E4F8;
 
-  --color-accent: #B45B2A;
-  --color-accent-hover: #94461B;
-  --color-accent-soft: #F7E7DC;
-  --color-gold: #D9935B;
+  --color-accent: #0369A1;
+  --color-accent-hover: #075985;
+  --color-accent-soft: #DFF2FD;
+  --color-gold: #7DD3FC;
 
-  --color-sage: #3F5A3D;
-  --color-sage-soft: #E5EFE4;
-  --color-danger: #A6362B;
-  --color-danger-soft: #FBEAE8;
+  --color-sage: #1E6B5C;
+  --color-sage-soft: #DDF4EE;
+  --color-danger: #B42318;
+  --color-danger-soft: #FEE4E2;
 
-  --color-border: rgba(35, 26, 21, 0.12);
-  --color-border-strong: rgba(35, 26, 21, 0.22);
+  --color-border: rgba(12, 74, 110, 0.14);
+  --color-border-strong: rgba(12, 74, 110, 0.26);
 
   /* Typography */
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -48,9 +48,9 @@
   --radius-lg: 22px;
   --radius-pill: 999px;
 
-  --shadow-sm: 0 2px 10px rgba(35, 26, 21, 0.06);
-  --shadow-md: 0 12px 30px rgba(35, 26, 21, 0.09);
-  --shadow-lg: 0 22px 50px rgba(35, 26, 21, 0.15);
+  --shadow-sm: 0 2px 10px rgba(12, 74, 110, 0.08);
+  --shadow-md: 0 12px 30px rgba(12, 74, 110, 0.12);
+  --shadow-lg: 0 22px 50px rgba(12, 74, 110, 0.18);
 
   /* Transitions */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

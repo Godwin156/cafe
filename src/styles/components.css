@@ -25,7 +25,7 @@
 
 .btn--primary:hover {
   background: var(--color-accent-hover);
-  box-shadow: 0 8px 20px rgba(180, 91, 42, 0.28);
+  box-shadow: 0 8px 20px rgba(3, 105, 161, 0.28);
 }
 
 .btn--dark {
@@ -49,12 +49,12 @@
 }
 
 .section--dark .btn--outline {
-  border-color: rgba(250, 246, 240, 0.35);
+  border-color: rgba(247, 252, 255, 0.4);
   color: var(--color-text-on-dark);
 }
 
 .section--dark .btn--outline:hover {
-  background: rgba(250, 246, 240, 0.12);
+  background: rgba(247, 252, 255, 0.14);
 }
 
 .btn--sm {
@@ -95,6 +95,7 @@
 /* Hero Section */
 .hero {
   padding-block: clamp(2.5rem, 6vw, 4.75rem) clamp(3rem, 6vw, 5rem);
+  background: linear-gradient(155deg, #CBEAFF 0%, #E7F5FE 52%, #FFFFFF 100%);
 }
 
 .hero-grid {
@@ -245,7 +246,7 @@
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: rgba(217, 147, 91, 0.16);
+  background: rgba(125, 211, 252, 0.2);
   color: var(--color-gold);
   display: inline-flex;
   align-items: center;
@@ -653,9 +654,9 @@
   overflow: hidden;
   border: 1px solid var(--color-border);
   background:
-    radial-gradient(circle at 25% 30%, rgba(180, 91, 42, 0.14), transparent 45%),
-    repeating-linear-gradient(0deg, rgba(35, 26, 21, 0.04) 0 1px, transparent 1px 36px),
-    repeating-linear-gradient(90deg, rgba(35, 26, 21, 0.04) 0 1px, transparent 1px 36px),
+    radial-gradient(circle at 25% 30%, rgba(14, 165, 233, 0.18), transparent 45%),
+    repeating-linear-gradient(0deg, rgba(12, 74, 110, 0.06) 0 1px, transparent 1px 36px),
+    repeating-linear-gradient(90deg, rgba(12, 74, 110, 0.06) 0 1px, transparent 1px 36px),
     var(--color-bg-alt);
   display: flex;
   align-items: center;

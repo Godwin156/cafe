@@ -3,7 +3,7 @@
   position: sticky;
   top: 0;
   z-index: 90;
-  background: rgba(250, 246, 240, 0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border);
@@ -67,7 +67,7 @@
 
 .nav-link:hover {
   color: var(--color-espresso);
-  background-color: rgba(35, 26, 21, 0.05);
+  background-color: rgba(12, 74, 110, 0.07);
 }
 
 .nav-link[aria-current='page'] {
@@ -183,7 +183,7 @@
   gap: 2.25rem;
   grid-template-columns: 1fr;
   padding-bottom: 2.5rem;
-  border-bottom: 1px solid rgba(250, 246, 240, 0.14);
+  border-bottom: 1px solid rgba(247, 252, 255, 0.18);
 }
 
 .footer-brand {
@@ -242,7 +242,7 @@
   position: fixed;
   inset: 0;
   z-index: 120;
-  background: rgba(24, 17, 13, 0.52);
+  background: rgba(12, 74, 110, 0.45);
   opacity: 0;
   pointer-events: none;
   transition: opacity var(--t-med);
